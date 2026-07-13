@@ -79,7 +79,7 @@ document.addEventListener("DOMContentLoaded", () => {
               messageDiv.textContent = 'Error removing participant';
               messageDiv.className = 'error';
               messageDiv.classList.remove('hidden');
-            }
+            } 
           });
         });
 
