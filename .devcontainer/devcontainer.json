@@ -2,7 +2,14 @@
   "name": "Python 3",
   "image": "mcr.microsoft.com/devcontainers/python:3.13",
   "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": {
+      "label": "Application",
+      "onAutoForward": "notify"
+    }
+  },
   "postCreateCommand": "pip install -r requirements.txt",
+  "postStartCommand": "uvicorn src.app:app --host 0.0.0.0 --port 8000",
   "customizations": {
     "vscode": {
       "extensions": [
